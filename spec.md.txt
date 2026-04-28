@@ -1,0 +1,35 @@
+# Project Spec: SignSpeak AI
+
+## Objective
+Build a real-time system that translates sign language gestures into spoken sentences using AI.
+
+## Features
+- Detect hand gestures using webcam
+- Convert gestures into words using ML model
+- Build sentences dynamically
+- Convert text into speech using ElevenLabs API
+- Provide real-time feedback
+
+## Inputs
+- Webcam video stream
+- Hand gestures
+
+## Outputs
+- On-screen text (word + sentence)
+- Spoken audio output
+
+## Components
+1. Vision Module (MediaPipe + OpenCV)
+2. ML Model (LSTM for gesture recognition)
+3. Sentence Builder
+4. Voice Module (ElevenLabs API)
+
+## Constraints
+- Must run in real time
+- Must avoid repeated speech
+- Must be simple to use
+
+## Future Improvements
+- Multi-language support
+- Emotion-based voice
+- Chatbot response system
